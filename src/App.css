@@ -1,0 +1,9 @@
+.app {
+  min-height: 100vh;
+  background: #f8fafc;
+  padding: 40px 60px;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+}
